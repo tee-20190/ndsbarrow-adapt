@@ -5,8 +5,9 @@ repository. `bytes` is the size of the author's local copy (`n/a` = not held loc
 pinned value from a released freeze file where one exists, otherwise computed on the local copy. Files whose names
 mark them as private, sealed or reserved were not opened for hashing (`not opened`).
 
-Trained weights: the Zenodo deposit of the 54 checkpoints evaluated in the paper is in preparation; its DOI will be added
-in a later release (README).
+Trained weights (status updated): the planned 54-checkpoint deposit for the first paper was not published; 11 of those
+54 checkpoints (plus all 58 Paper A checkpoints) are published at https://doi.org/10.5281/zenodo.23862470 (CC BY-SA 4.0)
+— see `WEIGHTS_STATUS.md` and `README.md`. Per-row descriptions below preserve the original release wording.
 
 ## Summary by reason
 

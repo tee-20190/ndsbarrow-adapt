@@ -12,7 +12,7 @@ Model weights (not in this repository; Zenodo, doi:10.5281/zenodo.23862470, hold
 checkpoints and the 58 of the second paper; see WEIGHTS_STATUS.md):
   Every released checkpoint is derived from the ADAF weights and is licensed under CC BY-SA 4.0,
   as required by the ADAF weights licence.
-  ADAF weights: CC BY-SA 4.0 (Čož et al. 2026; Zenodo, doi:10.5281/zenodo.15848662).
+  ADAF weights: CC BY-SA 4.0 (Kostovska et al. 2025; Zenodo v1.0.0 weights doi:10.5281/zenodo.15848663; concept doi:10.5281/zenodo.15848662; method Čož et al. 2026).
 
 Data attribution (as in the paper's Acknowledgements):
   LGLN DGM1 (CC BY 4.0), modified; Denkmalatlas Niedersachsen (CC BY-SA 4.0), modified; ADAF weights CC BY-SA 4.0
